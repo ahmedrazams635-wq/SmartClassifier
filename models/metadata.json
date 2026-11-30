@@ -1,0 +1,15 @@
+{
+  "best_model": "linear_svm",
+  "supports_proba": false,
+  "class_names": [
+    "Business",
+    "Entertainment",
+    "Health",
+    "Sports",
+    "Technology"
+  ],
+  "n_train_rows": 360,
+  "n_test_rows": 90,
+  "vectorizer_vocab_size": 872,
+  "trained_at_unix": 1795560777.464733
+}

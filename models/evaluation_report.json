@@ -1,0 +1,192 @@
+{
+  "best_model": "linear_svm",
+  "model_comparison": {
+    "logistic_regression": {
+      "accuracy": 0.9444444444444444,
+      "precision_macro": 0.9455452356381148,
+      "recall_macro": 0.9461988304093568,
+      "f1_macro": 0.9447275847275847,
+      "labels": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "confusion_matrix": [
+        [
+          16,
+          0,
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          18,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          17,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          17,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          17
+        ]
+      ],
+      "label_names": [
+        "Business",
+        "Entertainment",
+        "Health",
+        "Sports",
+        "Technology"
+      ]
+    },
+    "linear_svm": {
+      "accuracy": 0.9555555555555556,
+      "precision_macro": 0.9583625730994152,
+      "recall_macro": 0.9573099415204679,
+      "f1_macro": 0.9554968502336925,
+      "labels": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "confusion_matrix": [
+        [
+          16,
+          0,
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          18,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          17,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          17,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          18
+        ]
+      ],
+      "label_names": [
+        "Business",
+        "Entertainment",
+        "Health",
+        "Sports",
+        "Technology"
+      ]
+    },
+    "multinomial_naive_bayes": {
+      "accuracy": 0.9555555555555556,
+      "precision_macro": 0.9583625730994152,
+      "recall_macro": 0.9573099415204679,
+      "f1_macro": 0.9554968502336925,
+      "labels": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "confusion_matrix": [
+        [
+          16,
+          0,
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          18,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          17,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          17,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          18
+        ]
+      ],
+      "label_names": [
+        "Business",
+        "Entertainment",
+        "Health",
+        "Sports",
+        "Technology"
+      ]
+    }
+  },
+  "metadata": {
+    "best_model": "linear_svm",
+    "supports_proba": false,
+    "class_names": [
+      "Business",
+      "Entertainment",
+      "Health",
+      "Sports",
+      "Technology"
+    ],
+    "n_train_rows": 360,
+    "n_test_rows": 90,
+    "vectorizer_vocab_size": 872,
+    "trained_at_unix": 1795560777.464733
+  },
+  "training_seconds": 0.082
+}
